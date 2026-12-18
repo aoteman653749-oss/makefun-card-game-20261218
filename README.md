@@ -1,5 +1,9 @@
 # Gilded Tides
 
+[![make.fun bounty](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/aoteman653749-oss/makefun-card-game-20261218/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/aoteman653749-oss/makefun-card-game-20261218/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
+
 A complete, original card game that plays offline in a desktop browser from its own files.
 No network requests, no external assets — open `game/index.html` and play.
 
